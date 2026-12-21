@@ -1,0 +1,21 @@
+{
+  "name": "priyotulsipur",
+  "version": "1.0.0",
+  "description": "Community information portal for Tulsipur (Jamalpur) — market prices, notices, health & education directories, emergency numbers, gallery, and an admin dashboard.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "echo 'Open index.html in browser for development'",
+    "build": "echo 'No build step required - static HTML site'"
+  },
+  "keywords": [
+    "community",
+    "portal",
+    "tulsipur",
+    "bangladesh"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.6.1"
+  }
+}
